@@ -21,8 +21,8 @@ Sparta Store develops FiveM resources for roleplay communities and server owners
 | Resource | Description | Explore |
 | --- | --- | --- |
 | **SPARTA JUSTICE** | Advanced DOJ and court system for police, attorneys and judges. | [Product page](https://spartastore.shop/products/3-sparta-justice-script) · [Showcase](https://www.youtube.com/watch?v=r49fJgl6DGU) |
-| **SPS CHAT** | Customizable chat system with adjustable positioning, scaling and multiple themes. | [Store](https://spartastore.shop/) |
-| **SPS RESTART** | Immersive server restart countdowns, weather effects and customizable notifications. | [Store](https://spartastore.shop/) |
+| **SPS CHAT** | Customizable chat system with adjustable positioning, scaling and multiple themes. | [Store](https://spartastore.shop/) · [Showcase](https://www.youtube.com/watch?v=i_tjyG0Fb6M) |
+| **SPS RESTART** | Immersive server restart countdowns, weather effects and customizable notifications. | [Store](https://spartastore.shop/) · [Showcase](https://www.youtube.com/watch?v=RCiyAGdZSMQ) |
 
 ## Documentation and support
 
