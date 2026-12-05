@@ -20,7 +20,7 @@ Sparta Store develops FiveM resources for roleplay communities and server owners
 
 | Resource | Description | Availability |
 | --- | --- | --- |
-| **SPS DEVKIT** — **FREE** | FiveM developer toolkit with coordinate tools, entity inspection, visual zone building, prop placement, project management and exports. MIT licensed. | [GitHub repository](https://github.com/SpartaStore/sps_devkit) · Source upload pending |
+| **SPS DEVKIT** — **FREE** | FiveM developer toolkit with coordinate tools, entity inspection, visual zone building, prop placement, project management and exports. MIT licensed. | [GitHub repository](https://github.com/SpartaStore/sps_devkit) · [Download v1.2.0](https://github.com/SpartaStore/sps_devkit/raw/refs/heads/main/sps_devkit-1.2.0.zip) |
 
 ## Featured resources
 
