@@ -6,7 +6,7 @@
 
 **Premium FiveM Resources · Built for Better Roleplay**
 
-[Official Store](https://spartastore.shop/) • [Discord Community](https://discord.gg/33T4U3VeZT) • [YouTube Showcases](https://www.youtube.com/@SpartaServices)
+[Official Store](https://spartastore.shop/) • [Discord Community](https://discord.gg/gcF4VyJ6Pq) • [YouTube Showcases](https://www.youtube.com/@SpartaServices)
 
 </div>
 
@@ -42,7 +42,7 @@ Explore all seven released resources in the [official store](https://spartastore
 This organization is our public home for resource information and future documentation and community releases.
 
 - For product details and purchases, visit our [official website](https://spartastore.shop/).
-- For technical questions and customer support, join our [Discord community](https://discord.gg/33T4U3VeZT).
+- For technical questions and customer support, join our [Discord community](https://discord.gg/gcF4VyJ6Pq).
 - Watch demonstrations on [YouTube](https://www.youtube.com/@SpartaServices).
 
 ## Follow Sparta Store
